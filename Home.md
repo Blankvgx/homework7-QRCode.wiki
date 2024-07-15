@@ -1,4 +1,1 @@
-Welcome to the homework7-QRCode wiki!
-![
-![markQR](https://github.com/user-attachments/assets/7f201bc1-f9b2-482c-bced-149d5ff91e93)
-](markQR)
+![markQR](https://github.com/user-attachments/assets/863e9db8-6539-41ed-92a2-6c1c577fe460)
